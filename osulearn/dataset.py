@@ -99,7 +99,7 @@ def input_data(dataset, verbose=False):
 
     beatmaps = dataset['beatmap']
 
-    for index, beatmap in beatmaps.iteritems():
+    for index, beatmap in beatmaps.items():
         if verbose:
             _print_progress_bar(beatmaps.map(lambda b: b['Title']), index)
 
